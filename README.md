@@ -1,5 +1,7 @@
 # EMI Planner
 
+[Live demo](https://loan-emi-calculator-gilt-eta.vercel.app/)
+
 A clean React calculator for estimating monthly loan instalments (EMI), comparing principal vs. interest share, and inspecting a year-by-year or month-by-month repayment schedule in Indian rupees (`₹`).
 
 ## Features
